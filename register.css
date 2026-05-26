@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+/* ===============================
+   RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   BODY – FULL SCREEN
+================================ */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  font-family: 'Outfit', sans-serif;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* 🔥 NO SCROLL */
+}
+
+/* ===============================
+   NAV BAR
+================================ */
+nav {
+  position: relative;
+  width: 100%;
+  padding: 18px 40px 18px 250px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-logo {
+  width: 40px;
+  height: 40px;
+}
+
+nav h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+/* ===============================
+   CENTER FORM
+================================ */
+.main-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px; /* 🔥 exact gap */
+}
+
+/* ===============================
+   REGISTER CARD
+================================ */
+.container {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px 30px;
+
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 24px;
+}
+
+/* ===============================
+   INPUTS
+================================ */
+input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+/* ===============================
+   BUTTON
+================================ */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.6);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #b8cce7;
+  margin-bottom: 20px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  nav {
+    padding: 15px 20px;
+    justify-content: center;
+  }
+
+  .container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    min-height: 100svh;
+  }
+
+  .main-wrapper {
+    padding: 16px;
+  }
+
+  .container {
+    max-width: 420px;
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+
+  nav h1 {
+    font-size: 18px;
+  }
+
+  input {
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  button {
+    padding: 12px;
+    font-size: 15px;
+  }
+}

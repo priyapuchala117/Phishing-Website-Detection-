@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home page</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- ICON -->
+  <link rel="icon" href="/logo/phishing_9778385.png">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- NAV BAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="/logo/phishing_9778385.png" class="nav-logo">
+      <h1>Phishing Website Detection</h1>
+    </div>
+    <div class="nav-right">
+      <a href="#">Home</a>
+      <a href="#" onclick="openHistory(event)">History</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <div class="container">
+    <h1>🔐 Phishing Website Detection Tool</h1>
+    <p class="subtitle">Detect malicious websites instantly</p>
+
+    <input type="text" id="url" placeholder="https://example.com">
+    <button onclick="checkPhishing()">Check Website</button>
+
+    <div id="result-container" class="result-card" style="display: none;">
+      <div class="result-row">
+        <span class="res-label">Website Status</span>
+        <span class="res-value" id="res-status"></span>
+      </div>
+      <div class="result-row">
+        <span class="res-label">Protocol</span>
+        <span class="res-value" id="res-protocol"></span>
+      </div>
+      <div class="result-row">
+        <span class="res-label">Domain Age</span>
+        <span class="res-value" id="res-age"></span>
+      </div>
+      <div class="result-row">
+        <span class="res-label">Suspicious Keywords</span>
+        <span class="res-value" id="res-keywords"></span>
+      </div>
+      <div class="result-row">
+        <span class="res-label">URL Length</span>
+        <span class="res-value" id="res-length"></span>
+      </div>
+      <div class="result-row">
+        <span class="res-label">IP Address</span>
+        <span class="res-value" id="res-ip"></span>
+      </div>
+      <div class="result-row">
+        <span class="res-label">Overall Risk Score</span>
+        <span class="res-value" id="res-score"></span>
+      </div>
+    </div>
+    <p id="result-message" class="result-text"></p>
+  </div>
+
+  <!-- HISTORY MODAL -->
+  <div id="history-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeHistory()">&times;</span>
+      <h2>📜 Scan History</h2>
+      <ul id="history-list"></ul>
+      <button id="clear-history-btn" onclick="clearHistory()"
+        style="width: 100%; margin-top: 15px; padding: 10px; background: #ef4444; border: none; border-radius: 6px; color: white; cursor: pointer; font-weight: bold;">
+        Clear All History
+      </button>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Phishing Website Detection Tool | P Hema Lakshmi Priya
+  </footer>
+
+  <script src="script.js?v=8"></script>
+</body>
+
+</html>

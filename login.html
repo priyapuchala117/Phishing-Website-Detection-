@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Site</title>
+
+  <link rel="stylesheet" href="style.css?v=5">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/logo/phishing_9778385.png">
+</head>
+
+<body>
+
+  <!-- NAV BAR (LEFT LOGO + TEXT) -->
+  <nav>
+    <div class="nav-left">
+      <img src="/logo/phishing_9778385.png" alt="Logo" class="nav-logo">
+      <h1>Phishing Website Detection</h1>
+    </div>
+    <div class="nav-right">
+      <a href="register.html"
+        style="color: #94a3b8; text-decoration: none; font-weight: 600; font-size: 16px; transition: 0.3s;"
+        onmouseover="this.style.color='#38bdf8'" onmouseout="this.style.color='#94a3b8'">Register</a>
+    </div>
+  </nav>
+
+  <!-- LOGIN CARD -->
+  <div class="container">
+    <h1>Login</h1>
+    <p class="subtitle">Access the Phishing Detection Tool</p>
+
+    <p id="error-msg" style="color: #ef4444; font-size: 14px; margin-bottom: 10px; display: none;"></p>
+
+    <form onsubmit="event.preventDefault(); login()">
+      <input type="email" id="email" placeholder="Email Address" required autocomplete="off">
+      <input type="password" id="password" placeholder="Password" required autocomplete="new-password">
+
+      <button type="submit">Login</button>
+    </form>
+
+    <div class="examples" style="margin-top: 20px;">
+      <span onclick="window.location.href='register.html'">Don't have an account? Register</span>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Phishing Website Detection Tool | P Hema Lakshmi Priya
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js?v=8"></script>
+
+</body>
+
+</html>

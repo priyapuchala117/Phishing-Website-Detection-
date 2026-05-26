@@ -1,0 +1,318 @@
+/* ===============================
+   GOOGLE FONT
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+/* ===============================
+   RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   BODY – FULL PAGE BACKGROUND
+================================ */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  font-family: 'Outfit', sans-serif;
+  color: white;
+
+  /* center login card */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===============================
+   NAV BAR – LEFT ALIGNED
+================================ */
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 18px 40px;
+  /* left spacing */
+  padding-left: 250px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* Space out Left and Right */
+}
+
+/* LEFT SIDE */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* RIGHT SIDE */
+.nav-right a {
+  color: white;
+  /* Make it clearly visible */
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  /* Bolder */
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  /* Add border */
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-right {
+  margin-left: auto;
+  /* Force right alignment */
+}
+
+.nav-right a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: white;
+  color: #38bdf8;
+}
+
+/* LOGO IMAGE */
+.nav-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+/* NAV TEXT */
+nav h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+
+/* ===============================
+   LOGIN CARD (CENTER BOX)
+================================ */
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+
+  text-align: center;
+}
+
+/* LOGIN HEADING */
+.container h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 24px;
+}
+
+/* ===============================
+   INPUT FIELDS
+================================ */
+input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+
+  color: white;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+/* ===============================
+   LOGIN BUTTON
+================================ */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+
+  border-radius: 10px;
+  border: none;
+
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.6);
+}
+
+/* LINKS / EXAMPLES */
+.examples {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.examples span {
+  display: inline-block;
+  background: #1e293b;
+  padding: 5px 8px;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.examples span:hover {
+  background: #2563eb;
+}
+
+/* ===============================
+   FOOTER TEXT (BOTTOM)
+================================ */
+footer {
+  position: fixed;
+  bottom: 10px;
+  font-size: 14px;
+  color: #b8cce7;
+  text-align: center;
+  width: 100%;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 900px) {
+  nav {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 20px;
+    /* Override the desktop 250px padding */
+    align-items: center;
+    position: relative;
+  }
+
+  .nav-left {
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 5px;
+  }
+
+  .nav-right {
+    margin-left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    width: 90%;
+    max-width: 100%;
+    padding: 30px 20px;
+    margin-top: 20px;
+    /* Reduced margin since nav is relative */
+  }
+
+  body {
+    flex-direction: column;
+    height: auto;
+    padding-bottom: 60px;
+    /* Space for footer */
+  }
+
+  footer {
+    position: static;
+    margin-top: 40px;
+    padding-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav h1 {
+    font-size: 18px;
+  }
+
+  .nav-logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  .container h1 {
+    font-size: 24px;
+  }
+
+  .container {
+    padding: 25px 15px;
+  }
+}
+
+/* ===============================
+   PAGE LAYOUT FIX
+================================ */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  font-family: 'Outfit', sans-serif;
+  color: white;
+}
+
+/* CENTER LOGIN FORM */
+.main-wrapper {
+  flex: 1;                      /* 🔥 remaining space */
+  display: flex;
+  align-items: center;          /* 🔥 vertical center */
+  justify-content: center;      /* 🔥 horizontal center */
+}
+
+/* LOGIN CARD */
+.container {
+  width: 100%;
+  max-width: 360px;             /* neat size */
+  padding: 30px;
+  margin: auto;  
+}
+
+/* FOOTER ALWAYS BOTTOM */
+footer {
+           /* 🔥 bottom ki */
+  text-align: center;
+  padding: 10px 50px;
+  font-size: 14px;
+  color: #b8cce7;
+  margin-top: 10px;
+  margin-bottom: 2px;
+}
+
+
